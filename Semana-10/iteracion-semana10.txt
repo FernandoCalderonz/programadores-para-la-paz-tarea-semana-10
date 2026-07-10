@@ -1,0 +1,20 @@
+1. ¿Qué 2 tareas del backlog harías primero?
+ -Desarrollar la función para que los habitantes puedan reportar
+  problemas de infraestructura con fotos y ubicación.
+ -Crear la opción para que los líderes comunitarios asignen cada
+  reporte a un responsable.
+2. ¿Por qué son las más importantes?
+ -Porque sin la posibilidad de registrar los problemas no
+   existiría información para gestionar, y asignar un responsable
+   permite que cada caso tenga seguimiento y no quede sin atender.
+3. ¿Qué significa para ti que una tarea esté “terminada”?
+ -Una tarea está terminada cuando cumple con los requisitos planteados,
+   funciona correctamente y está lista para ser utilizada por los
+   usuarios sin presentar errores importantes.
+
+  Definición de Terminado
+ -La funcionalidad cumple con los requisitos establecidos.
+ -No presenta errores durante las pruebas realizadas.
+ -El código fue guardado en el repositorio con un commit descriptivo.
+ -La funcionalidad fue documentada para que el equipo pueda entender
+  su uso.

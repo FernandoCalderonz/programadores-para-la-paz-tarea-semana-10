@@ -1,0 +1,49 @@
+Flujo de automatización: Notificación de un nuevo reporte
+1. Evento (Disparador):
+Un usuario registra un nuevo reporte en un formulario web o en una base de
+datos.
+2. Validación:
+n8n verifica que el reporte tenga la información obligatoria (título, fecha
+y descripción).
+Si falta algún dato, el flujo termina y registra
+el error.
+3. Procesamiento:
+n8n asigna un número único al reporte.
+Registra la fecha y la hora de creación.
+4. Acción principal:
+n8n envía un mensaje al grupo de Telegram del equipo.
+Mensaje enviado:
+📢 Nuevo reporte recibido.
+🆔 Reporte: #1254
+📅 Fecha: 8/07/2026
+📌 Estado: Pendiente de revisión.
+Por favor, ingresar al sistema para revisarlo.
+5. Registro:
+El sistema guarda que la notificación fue enviada correctamente.
+6. Confirmación:
+Si Telegram responde que el mensaje fue entregado, el estado cambia a
+"Notificado".
+Si ocurre un error, n8n intenta enviarlo nuevamente o registra la falla
+para revisión.
+Información que no debe enviarse por seguridad
+Contraseñas o claves de acceso.
+Números de documento.
+Direcciones de domicilio.
+Números de teléfono.
+Correos electrónicos personales.
+Información médica o financiera.
+Datos sensibles de los usuarios.
+
+
+Flujo resumido
+Nuevo reporte registrado
+
+Validar información
+
+Asignar número de reporte
+
+Enviar mensaje a Telegram
+
+Registrar envío
+
+Confirmar entrega o reintentar si falla

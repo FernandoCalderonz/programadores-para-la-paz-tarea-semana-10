@@ -1,0 +1,10 @@
+1.Como habitante de la comunidad, quiero reportar problemas de infraestructura
+  con fotos y ubicación para que las autoridades puedan atenderlos.
+2.Como líder comunitario, quiero asignar cada reporte a un responsable para
+  organizar su seguimiento.
+3.Como ciudadano, quiero recibir una notificación cuando el estado de mi
+  reporte cambie para conocer los avances.
+4.Como funcionario de la alcaldía, quiero actualizar el estado de cada caso
+  para mantener informada a la comunidad.
+5.Como veedor ciudadano, quiero visualizar estadísticas de los reportes por
+  tipo de problema para identificar las necesidades más urgentes del barrio.

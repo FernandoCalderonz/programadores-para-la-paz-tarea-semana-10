@@ -1,0 +1,12 @@
+Las metodologías ágiles permiten organizar el trabajo en pequeñas tareas y adaptarse
+rápidamente a los cambios, esto facilita que los equipos colaboren de forma más
+eficiente y mejoren continuamente sus procesos, la automatización ayuda a reducir el
+tiempo dedicado a tareas repetitivas, disminuyendo errores y agilizando las
+respuestas. Herramientas como n8n permiten conectar diferentes servicios sin
+necesidad de realizar cada acción manualmente. Además, Telegram es un canal útil para
+enviar notificaciones inmediatas a los miembros de una comunidad. Esto mejora la
+comunicación y mantiene a todos informados sobre novedades o reportes, en un proceso
+de participación ciudadana, estas herramientas favorecen una mejor organización,
+mayor transparencia y una respuesta más rápida a las necesidades de la comunidad.
+Como resultado, se fortalece la participación y el trabajo colaborativo entre
+ciudadanos y organizaciones.
